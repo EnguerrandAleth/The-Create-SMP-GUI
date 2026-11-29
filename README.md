@@ -5,7 +5,7 @@ Ce projet a pour but d'améliorer les textures actuelles du serveur Minecraft [T
 les règles du [serveur discord](https://discord.gg/M3QzQA7UaG) s'appliquent aussi ici.
 Si vous rencontrez tout problème faites nous le remonter via l'onglet "ISSUES".
 ## Contributions et contributeurs :
-Si vous souhaitez faites une pull request vérifiez qu'elle respecte nos conditions ([PR.md](/PR.md)).
+Si vous souhaitez faites une pull request vérifiez qu'elle respecte nos conditions ([PR.md](/PR.md)) .
 **Contributeurs :**
 - enguerrand_aleth
 - Drid_11
