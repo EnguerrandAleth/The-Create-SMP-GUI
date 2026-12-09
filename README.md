@@ -1,4 +1,4 @@
-<h1 align="center">The Create SMP GUI</h1>
+<h1 align="center">TCS GUI</h1>
 
 ## Objectif et description :
 Ce projet a pour but d'améliorer les textures actuelles du serveur Minecraft [The Create SMP](https://thecreatesmp.fr/) notre DA actuelle est de se rapprocher le plus possible du style de Create(steampunk/brass theme/carboard).
